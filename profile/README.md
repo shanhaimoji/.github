@@ -15,7 +15,7 @@
 
 ## 开源创作者资产
 
-- [**`shanhaimoji/writing-templates`**](https://github.com/shanhaimoji/writing-templates)（`CC-BY-4.0`）：6 套即拷即用的中文长篇小说、影视立项与竖屏短剧 Markdown 标准创作模板（含三维世界书开书骨架、短剧前 3 集黄金钩子、故事梗概与商业策划案、多人编剧室统稿交接清单、中文剧本 9 要素行业通行排版样张，以及官方 8 大类 57 项去 AI 翻译腔禁词与人话替换表）。
+- [**`shanhaimoji/writing-templates`**](https://github.com/shanhaimoji/writing-templates)（`CC-BY-4.0`）：8 套即拷即用的中文长篇小说、影视立项与竖屏短剧 Markdown 标准创作模板（含三维世界书开书骨架、短剧前 3 集黄金钩子、故事梗概与商业策划案、多人编剧室统稿交接清单、中文剧本 9 要素行业通行排版样张、官方 8 大类 57 项去 AI 翻译腔禁词与人话替换表、微短剧/网剧备案报审表与 1500 字闭合梗概自检单，以及长篇多视角「故事此刻」防剧透卡与跨卷伏笔三态台账）。
 
 ## 核心工程能力与五档山海引擎
 
